@@ -1,0 +1,4 @@
+Icônes : game-icons.net, licence Creative Commons BY 3.0 (https://creativecommons.org/licenses/by/3.0/).
+Auteurs : Lorc (lorcblog.blogspot.com), Delapouite (delapouite.com), Skoll.
+Fichiers extraits de https://github.com/game-icons/icons, fond retiré, couleur pilotée par CSS.
+Les logos des ressources (dossier ressources) sont composés à partir des images fournies par le créateur du jeu.
