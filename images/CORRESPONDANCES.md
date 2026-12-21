@@ -5,6 +5,15 @@ Pour un élément qui a aussi une icône gravée (dossier icones), le logo l'emp
 
 Adresse de base : https://tanguy-ribereaugayon.github.io/pseudo.github.io/images/
 
+## Emblème du jeu
+
+| Fichier | Usage |
+| --- | --- |
+| embleme.svg | Logo du jeu (aigle sur le globe, lauriers, engrenages, usines), fond transparent, grand format (page du mot de passe) |
+| embleme-parchemin.svg | Même logo, pour un fond parchemin |
+| embleme-petit.svg | Même logo en petit, pour les en-têtes (48 px et moins) |
+| embleme.webp | Même logo en image simple, 512 px |
+
 ## Ressources (dossier ressources)
 
 | Fichier | Élément du jeu | Émojis remplacés |
